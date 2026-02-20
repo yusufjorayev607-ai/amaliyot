@@ -1,0 +1,136 @@
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+}
+
+body {
+  --bg: #ffffff;
+  --text: #000000;
+}
+
+body.dark {
+  --bg: #ffffff;
+  --text: #ffffff;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.dark {
+  --bg: #0f172a;
+  --text: #e5e7eb;
+}
+.container{
+width: 100%;
+min-width: 110px;
+padding-left: 20px;
+padding-right: 20px;
+margin-left: auto;
+margin-right: auto;
+}
+#themeToggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.icon {
+  width: 26px;
+  height: 26px;
+  transition: opacity 0.3s, transform 0.4s;
+}
+
+/* light (default) */
+.sun { opacity: 0; transform: rotate(-90deg) scale(0); }
+.moon { opacity: 1; }
+
+/* dark mode */
+.dark .sun {
+  opacity: 1;
+  transform: rotate(0) scale(1);
+  color: #ffffff;
+}
+.dark .moon {
+  opacity: 0;
+  transform: rotate(90deg) scale(0);
+}
+body {
+  --bg: #ffffff;
+  --text: #000000;
+}
+
+body.dark {
+  --bg: #0f172a;
+  --text: #ffffff;
+}
+.moon{
+  color: #e5e7eb;
+}
+/* loder */
+.loader-wrapper {
+	width: 100%;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: fixed;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	z-index: 50;
+	background-color: #000;
+}
+.loader {
+	width: 48px;
+	height: 48px;
+	border: 5px solid #fff;
+	border-bottom-color: #ff3d00;
+	border-radius: 50%;
+	display: inline-block;
+	box-sizing: border-box;
+	animation: rotation 5s linear infinite;
+}
+/* HEADER */
+
+header{
+  padding-top: 16px;
+  padding-bottom: 16px;
+  background-color: rgb(14, 99, 99);
+}
+.site-header-container{
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+}
+.logo{
+  font-size: 30px;
+  color: #fff;
+  text-decoration: none;
+  margin-left: 30px;
+}
+.nav{
+  padding: 0;
+	display: flex;
+	list-style-type: none;
+	margin:0;
+	align-items: center;
+  margin-right: 30px;
+}
+.nav a{
+  color: #fff;
+  margin-right: 50px;
+  text-decoration: none;
+  transition: all 0.4s ease;
+  font-family: sans-serif;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+.nav a:hover{
+  color: #f80909;
+}
+.nav a:active{
+  color: #111111;
+}
