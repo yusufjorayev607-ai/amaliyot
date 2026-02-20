@@ -26,3 +26,30 @@ toggle.onclick = () => {
 	setTimeout(() => {
 		loaderWrapper.style.display = `none`
 	}, 1000)
+
+
+  const header = document.getElementById("header");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
+      header.classList.add("sticky");
+    } else {
+      header.classList.remove("sticky");
+    }
+  });
+const menuBtn = document.querySelector(`.menu-btn`)
+	const navigation = document.querySelector(`.navigation`)
+	const navigationItems = document.querySelectorAll(`.nav a`)
+
+
+	menuBtn.addEventListener(`click`, () => {
+		menuBtn.classList.toggle(`active`);
+		navigation.classList.toggle(`active`);
+	})
+
+	navigationItems.forEach(navItme => {
+		navItme.addEventListener(`click`, () => {
+			menuBtn.classList.remove(`active`)
+			navigation.classList.remove(`active`)
+		})
+	})
